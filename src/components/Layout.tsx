@@ -45,7 +45,12 @@ export default function Layout() {
             </SheetTrigger>
             <SheetContent side="left" className="w-[280px] p-0 border-r flex flex-col">
               <div className="h-16 flex items-center px-6 border-b">
-                <SheetTitle className="text-xl font-bold text-primary m-0">Yesod</SheetTitle>
+                <SheetTitle className="flex flex-col items-start leading-none m-0">
+                  <span className="text-2xl font-bold tracking-tight text-primary">YESOD</span>
+                  <span className="text-[0.6rem] uppercase tracking-[0.3em] text-foreground font-light mt-0.5">
+                    Automation
+                  </span>
+                </SheetTitle>
                 <SheetDescription className="sr-only">
                   Menu de navegação principal do sistema
                 </SheetDescription>
@@ -57,10 +62,12 @@ export default function Layout() {
           </Sheet>
 
           <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-            <div className="w-8 h-8 bg-primary rounded-md flex items-center justify-center text-primary-foreground font-bold">
-              Y
+            <div className="flex flex-col items-start leading-none">
+              <span className="text-2xl font-bold tracking-tight text-primary">YESOD</span>
+              <span className="text-[0.6rem] uppercase tracking-[0.3em] text-foreground font-light mt-0.5">
+                Automation
+              </span>
             </div>
-            <span className="text-xl font-bold hidden sm:inline-block">Yesod Automation</span>
           </Link>
         </div>
 

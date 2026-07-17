@@ -5,6 +5,7 @@ import { AboutSection } from '@/components/sections/AboutSection'
 import { ServicesSection } from '@/components/sections/ServicesSection'
 import { BenefitsSection } from '@/components/sections/BenefitsSection'
 import { CtaSection } from '@/components/sections/CtaSection'
+import { ClosingStatement } from '@/components/sections/ClosingStatement'
 
 const ProcessSection = lazy(() =>
   import('@/components/sections/ProcessSection').then((m) => ({ default: m.ProcessSection })),
@@ -42,6 +43,7 @@ export default function Index() {
       <Suspense fallback={<SectionSkeleton />}>
         <SolutionsSection />
       </Suspense>
+      <ClosingStatement />
       <CtaSection />
     </div>
   )

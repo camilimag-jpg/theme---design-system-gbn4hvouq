@@ -22,10 +22,12 @@ export default function Contact() {
             <CardTitle className="text-sm">Email</CardTitle>
           </CardHeader>
           <CardContent className="pt-0">
-            <p className="text-xs text-muted-foreground">contato@yesod.com</p>
+            <a href="mailto:contato@yesod.com.br" className="text-sm text-primary hover:underline">
+              contato@yesod.com.br
+            </a>
           </CardContent>
         </Card>
-        <Card className="border-border shadow-subtle">
+        <Card className="border-border shadow-subtle transition-colors hover:border-primary/50">
           <CardHeader className="items-center text-center pb-2">
             <div className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-1">
               <MessageCircle className="w-5 h-5" />
@@ -33,7 +35,14 @@ export default function Contact() {
             <CardTitle className="text-sm">WhatsApp</CardTitle>
           </CardHeader>
           <CardContent className="pt-0">
-            <p className="text-xs text-muted-foreground">+55 (11) 99999-9999</p>
+            <a
+              href="https://wa.me/551153063212"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-sm text-primary hover:underline"
+            >
+              +55 11 5306-3212
+            </a>
           </CardContent>
         </Card>
         <Card className="border-border shadow-subtle">
@@ -44,13 +53,15 @@ export default function Contact() {
             <CardTitle className="text-sm">Localização</CardTitle>
           </CardHeader>
           <CardContent className="pt-0">
-            <p className="text-xs text-muted-foreground">São Paulo, Brasil</p>
+            <p className="text-sm text-muted-foreground mt-1">São Paulo, Brasil</p>
           </CardContent>
         </Card>
       </div>
-      <Button size="lg" className="hover-scale">
-        Solicitar Diagnóstico
-      </Button>
+      <a href="https://wa.me/551153063212" target="_blank" rel="noopener noreferrer">
+        <Button size="lg" className="hover-scale">
+          Solicitar Diagnóstico
+        </Button>
+      </a>
     </div>
   )
 }
