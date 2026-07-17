@@ -13,6 +13,7 @@ import {
 } from '@/components/ui/sheet'
 import { NavLinks } from '@/components/nav-links'
 import { Footer } from '@/components/footer'
+import { Logo } from '@/components/logo'
 
 export default function Layout() {
   const { theme, setTheme } = useTheme()
@@ -45,15 +46,11 @@ export default function Layout() {
             </SheetTrigger>
             <SheetContent side="left" className="w-[280px] p-0 border-r flex flex-col">
               <div className="h-16 flex items-center px-6 border-b">
-                <SheetTitle className="flex flex-col items-start leading-none m-0">
-                  <span className="text-2xl font-bold tracking-tight text-primary">YESOD</span>
-                  <span className="text-[0.6rem] uppercase tracking-[0.3em] text-foreground font-light mt-0.5">
-                    Automation
-                  </span>
-                </SheetTitle>
+                <SheetTitle className="sr-only">Yesod Automation</SheetTitle>
                 <SheetDescription className="sr-only">
                   Menu de navegação principal do sistema
                 </SheetDescription>
+                <Logo />
               </div>
               <div className="flex-1 overflow-y-auto py-6 px-4">
                 <NavLinks variant="vertical" onClick={() => setSheetOpen(false)} />
@@ -61,13 +58,8 @@ export default function Layout() {
             </SheetContent>
           </Sheet>
 
-          <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-            <div className="flex flex-col items-start leading-none">
-              <span className="text-2xl font-bold tracking-tight text-primary">YESOD</span>
-              <span className="text-[0.6rem] uppercase tracking-[0.3em] text-foreground font-light mt-0.5">
-                Automation
-              </span>
-            </div>
+          <Link to="/" className="hover:opacity-80 transition-opacity duration-200">
+            <Logo />
           </Link>
         </div>
 

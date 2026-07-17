@@ -93,7 +93,7 @@ export function BenefitsSection() {
             return (
               <div
                 key={benefit.id}
-                className="flex flex-col items-center text-center p-6 rounded-lg bg-card border border-border hover:border-primary/30 transition-colors duration-200"
+                className="premium-card flex flex-col items-center text-center p-6 rounded-lg bg-card"
               >
                 <div className="w-10 h-10 rounded-full bg-primary/10 text-primary flex items-center justify-center mb-3">
                   <Icon className="w-5 h-5" />

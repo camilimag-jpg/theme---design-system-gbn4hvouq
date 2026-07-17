@@ -69,10 +69,7 @@ export function ServicesSection() {
           {SERVICES.map((service) => {
             const Icon = service.icon
             return (
-              <Card
-                key={service.id}
-                className="hover-scale border-border shadow-subtle hover:shadow-elevation transition-shadow duration-300"
-              >
+              <Card key={service.id} className="premium-card">
                 <CardHeader>
                   <div className="w-12 h-12 rounded-lg bg-primary/10 text-primary flex items-center justify-center mb-4">
                     <Icon className="w-6 h-6" />

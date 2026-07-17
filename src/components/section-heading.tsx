@@ -15,9 +15,11 @@ export function SectionHeading({ title, description, className }: SectionHeading
       ref={ref}
       className={cn('text-center mb-12 scroll-reveal', isVisible && 'revealed', className)}
     >
-      <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">{title}</h2>
+      <h2 className="mb-6">{title}</h2>
       {description && (
-        <p className="text-muted-foreground max-w-2xl mx-auto text-lg">{description}</p>
+        <p className="text-muted-foreground max-w-[65ch] mx-auto text-lg leading-relaxed">
+          {description}
+        </p>
       )}
     </div>
   )
