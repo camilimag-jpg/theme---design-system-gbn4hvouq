@@ -5,32 +5,32 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 215 25% 15%;
+    --foreground: 15 41% 10%;
 
     --card: 0 0% 100%;
-    --card-foreground: 215 25% 15%;
+    --card-foreground: 15 41% 10%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 15%;
+    --popover-foreground: 15 41% 10%;
 
-    --primary: 152 68% 40%;
+    --primary: 215 85% 35%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 11 85% 55%;
+    --secondary: 215 60% 50%;
     --secondary-foreground: 0 0% 100%;
 
     --muted: 215 15% 85%;
     --muted-foreground: 215 15% 40%;
 
-    --accent: 270 60% 50%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 180 100% 50%;
+    --accent-foreground: 215 25% 10%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
 
     --border: 215 20% 90%;
     --input: 215 20% 90%;
-    --ring: 152 68% 40%;
+    --ring: 215 85% 35%;
 
     --radius: 0.75rem;
   }
@@ -45,29 +45,35 @@
     --popover: 215 25% 12%;
     --popover-foreground: 0 0% 95%;
 
-    --primary: 152 68% 50%;
-    --primary-foreground: 215 25% 10%;
+    --primary: 215 85% 50%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 11 85% 55%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 215 60% 65%;
+    --secondary-foreground: 215 25% 10%;
 
     --muted: 215 15% 30%;
     --muted-foreground: 215 15% 70%;
 
-    --accent: 270 60% 50%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 180 100% 60%;
+    --accent-foreground: 215 25% 10%;
 
     --destructive: 0 62.8% 30.6%;
     --destructive-foreground: 0 0% 95%;
 
     --border: 215 20% 20%;
     --input: 215 20% 20%;
-    --ring: 152 68% 50%;
+    --ring: 215 85% 50%;
   }
 
   * {
     @apply border-border;
   }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+  }
+
   body {
     @apply bg-background text-foreground;
   }
@@ -103,7 +109,7 @@
 
   @keyframes slide-in-up {
     from {
-      transform: translateY(12px);
+      transform: translateY(20px);
       opacity: 0;
     }
     to {
@@ -113,14 +119,27 @@
   }
 
   .animate-fade-in {
-    animation: fade-in 300ms ease-out forwards;
+    animation: fade-in 400ms ease-out forwards;
   }
 
   .animate-slide-in-up {
-    animation: slide-in-up 400ms ease-out forwards;
+    animation: slide-in-up 500ms ease-out forwards;
   }
 
   .hover-scale {
     @apply transition-transform duration-200 hover:scale-[1.02];
+  }
+
+  .scroll-reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition:
+      opacity 400ms ease-out,
+      transform 500ms ease-out;
+  }
+
+  .scroll-reveal.revealed {
+    opacity: 1;
+    transform: translateY(0);
   }
 }

@@ -10,11 +10,7 @@ import { LoadingSpinner } from '@/components/loading-spinner'
 import NotFound from '@/pages/NotFound'
 
 const Index = lazy(() => import('@/pages/Index'))
-const Features = lazy(() => import('@/pages/Features'))
-const Pricing = lazy(() => import('@/pages/Pricing'))
-const About = lazy(() => import('@/pages/About'))
 const Contact = lazy(() => import('@/pages/Contact'))
-const Blog = lazy(() => import('@/pages/Blog'))
 const Login = lazy(() => import('@/pages/Login'))
 
 const App = () => (
@@ -28,11 +24,7 @@ const App = () => (
             <Routes>
               <Route element={<Layout />}>
                 <Route path="/" element={<Index />} />
-                <Route path="/features" element={<Features />} />
-                <Route path="/pricing" element={<Pricing />} />
-                <Route path="/about" element={<About />} />
                 <Route path="/contact" element={<Contact />} />
-                <Route path="/blog" element={<Blog />} />
                 <Route path="/login" element={<Login />} />
               </Route>
               <Route path="*" element={<NotFound />} />
